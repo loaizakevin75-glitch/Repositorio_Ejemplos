@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Básica</title>
+</head>
+<body>
+    <h2>Calculadora</h2>
+   
+
+    <script>
+         
+            let n1 = parseFloat(prompt('num1'));
+            let n2 = parseFloat(prompt('num2'));
+            alert('suma \n'+'resta \n'+'multiplicacion \n'+'division \n'+'modulo \n'+'potencia ');
+            let operacion = prompt ('Escoge una operacion');
+            let resultado;
+
+            switch(operacion) {
+                case 'suma':
+                    resultado = n1 + n2;
+                    break;
+                case 'resta':
+                    resultado = n1 - n2;
+                    break;
+                case 'multiplicacion':
+                    resultado = n1 * n2;
+                    break;
+                case 'division':
+                    resultado = n2 !== 0 ? n1 / n2 : 'Error: división por cero';
+                    break;
+                case 'modulo':
+                    resultado = n2 !== 0 ? n1 % n2 : 'Error: división por cero';
+                    break;
+                case 'potencia':
+                    resultado = Math.pow(n1, n2);
+                    break;
+                default:
+                    resultado = 'Operación no válida';
+            }
+
+            document.write('Resultado:' + resultado);
+        
+    </script>
+</body>
+</html>
